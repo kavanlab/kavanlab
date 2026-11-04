@@ -1,10 +1,6 @@
-<!-- <p align="center">
-  <img src="https://img.shields.io/badge/Rust-Developer-F07832?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open-Source-2EA44F?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=kavanlab&label=PROFILE+VIEWS&color=F07832&style=for-the-badge" /> 
-</p>-->
+
 <p align="center">
-  <img src="./assets/Rust Developer Mountain Terminal Banner.png" width="100%" alt="kavan banner">
+  <img src="./assets/banner.png" width="100%" alt="kavan banner">
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kavanlab&label=Profile%20Views&color=F07832&style=for-the-badge" alt="Profile Views" />
@@ -31,8 +27,13 @@ Systems programming and building efficient, reliable, and thoughtfully designed 
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
+## Currently
+
+- 📚 Learning Rust by building [hecto-rs](https://github.com/kavanlab/hecto-rs)
+- 🔨 Preparing my first open-source tool for release
+
 ---
 
 <p align="center">
-  <sub>Learning Rust, one step at a time. 🦀</sub>
+  <sub>🦀</sub>
 </p>
