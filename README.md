@@ -31,7 +31,7 @@ Systems programming and building efficient, reliable, and thoughtfully designed 
 - 📚 Learning Rust by building [hecto-rs](https://github.com/kavanlab/hecto-rs)
 - 🔨 Preparing my first open-source tool for release
 
----
+
 ## Roadmap
 
 - [ ] Finish hecto-rs
