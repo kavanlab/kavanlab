@@ -26,19 +26,6 @@ Systems programming and building efficient, reliable, and thoughtfully designed 
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-## Currently
-
-- 📚 Learning Rust by building [hecto-rs](https://github.com/kavanlab/hecto-rs)
-- 🔨 Preparing my first open-source tool for release
-
-
-## Roadmap
-
-- [ ] Finish hecto-rs
-- [ ] Release my first Linux tool
-- [ ] Build a clipboard manager
-- [ ] Explore a Rust core with a Flutter UI
-
 ---
 
 <p align="center">
