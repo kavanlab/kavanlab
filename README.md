@@ -1,7 +1,8 @@
+<!-- Banner -->
 <p align="center">
   <img src="./assets/banner.png" width="100%" alt="kavan banner">
 </p>
-<-- Profile View !-->
+<!-- Profile View -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kavanlab&label=Profile%20Views&color=F07832&style=for-the-badge" alt="Profile Views" />
 </p>
@@ -28,9 +29,10 @@ Systems programming and building efficient, reliable, and thoughtfully designed 
 </p>
 
 ---
+<!-- RUST LOGO -->
 
 <p align="center">
-  <sub>
+  <pre>
                    ░░░░    ___  _   _  ___  _____  ░░░        
              ░▒▒▒▒░   | _ \| | | |/ __||_   _|  ▒▒▒░░       
            ░▒▒▒▒    ░░|   /| |_| |\__ \  | | ▒░    ░▒▒▒▒     
@@ -47,6 +49,6 @@ Systems programming and building efficient, reliable, and thoughtfully designed 
                 ░▒░   ░░░ ░░░░░░░░░░░░░░░ ░░   ░░░          
                  ░░ ░░                      ░░ ░░           
                      ░                      ░
-  </sub>
+  </pre>
 </p>
 
