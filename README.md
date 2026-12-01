@@ -31,9 +31,9 @@ Systems programming and building efficient, reliable, and thoughtfully designed 
 ---
 <!-- RUST LOGO -->
 
-<p align="center">
+<div align="center">
   <pre>
-                   ░░░░    ___  _   _  ___  _____  ░░░        
+               ░░░░    ___  _   _  ___  _____  ░░░        
              ░▒▒▒▒░   | _ \| | | |/ __||_   _|  ▒▒▒░░       
            ░▒▒▒▒    ░░|   /| |_| |\__ \  | | ▒░    ░▒▒▒▒     
            ░▒▒▒▒ ░░░▒░|_|_\ \___/ |___/  |_| ▒▒░░  ░▒▒▒▒     
@@ -47,8 +47,8 @@ Systems programming and building efficient, reliable, and thoughtfully designed 
              ░░       ░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░░       ░░       
                   ░░░░   ░░░░░░░░░░░░░░░░    ░░░            
                 ░▒░   ░░░ ░░░░░░░░░░░░░░░ ░░   ░░░          
-                 ░░ ░░                      ░░ ░░           
+                ░░ ░░ 🦀Rewrite it in Rust🦀 ░░ ░░           
                      ░                      ░
   </pre>
-</p>
+</div>
 
