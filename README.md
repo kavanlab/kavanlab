@@ -1,6 +1,7 @@
 <p align="center">
   <img src="./assets/banner.png" width="100%" alt="kavan banner">
 </p>
+<-- Profile View --!>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kavanlab&label=Profile%20Views&color=F07832&style=for-the-badge" alt="Profile Views" />
 </p>
@@ -29,6 +30,23 @@ Systems programming and building efficient, reliable, and thoughtfully designed 
 ---
 
 <p align="center">
-  <sub>🦀</sub>
+  <sub>
+                   ░░░░    ___  _   _  ___  _____  ░░░        
+             ░▒▒▒▒░   | _ \| | | |/ __||_   _|  ▒▒▒░░       
+           ░▒▒▒▒    ░░|   /| |_| |\__ \  | | ▒░    ░▒▒▒▒     
+           ░▒▒▒▒ ░░░▒░|_|_\ \___/ |___/  |_| ▒▒░░  ░▒▒▒▒     
+           ░▒▒▒▒░░░░░                         ░░░░░▒▒▒▒     
+           ░░▒▒▒▒▒░         ░░▒░  ░░░░         ░▒▒▒▒▒░░     
+             ░▒▒░░         ░▓▒     ░▒▓▒░        ░░▒▒░       
+               ░░░       ░▒▒▒▒░░░░░░▒▒▒▒▒       ░░░         
+                ░░▒▒░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░░▒▒░░          
+                    ░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░              
+              ░░░░░ ░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░ ░░░░░        
+             ░░       ░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░░       ░░       
+                  ░░░░   ░░░░░░░░░░░░░░░░    ░░░            
+                ░▒░   ░░░ ░░░░░░░░░░░░░░░ ░░   ░░░          
+                 ░░ ░░                      ░░ ░░           
+                     ░                      ░
+  </sub>
 </p>
 
