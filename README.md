@@ -31,8 +31,9 @@ Systems programming and building efficient, reliable, and thoughtfully designed 
 ---
 <!-- RUST LOGO -->
 
-<div align="center">
-  <pre>🦀
-  </pre>
-</div>
+<p align="center">
+  <sub>
+    🦀
+  </sub>
+</p>
 
